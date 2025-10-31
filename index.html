@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ClickTheClick</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="game-box">
+            <div>
+                <h1>ClickTheClick</h1>
+                <p>Крутой кликер</p>
+                <h3>Имя капибары: <span id="IName"></span></h3>
+                <div id="TheDiv" class="hhh">
+                    <button onclick="Click()">
+                        <img src="https://avatars.mds.yandex.net/i?id=df6d7fb3590494b3483897a23d06d055_l-9847927-images-thumbs&n=13" id="im">
+                    </button>
+                    <p id="result"></p>
+                    <p>У вас <span id="money">0</span> коинов</p>
+                    <button class="button" onclick="upgrade()">Улучшить</button>
+                    <p></p>
+                    <h2>Магазин</h2>
+                    <p>Здесь есть товары</p>
+                    <h3>Корона</h3>
+                    <img src="https://avatars.mds.yandex.net/i?id=aeeb91bf8765be0d4e77db95e08cecaa_l-10332876-images-thumbs&n=13">
+                    <h4>Для чего: увеличивает заработок в 1 секунду на 1 коин, стоимость:2000</h4>
+                    <button onclick="sell1()" class="button">Купить</button>
+                    <h3>Чипсы</h3>
+                    <img src="https://avatars.mds.yandex.net/get-mpic/4907979/img_id8736276364948842589.jpeg/orig">
+                    <h4>Просто чипсы, стоит: 500</h4>
+                    <button onclick="sell2()" class="button">Купить</button>
+                    <h3>Машина</h3>
+                    <img src="https://avatars.mds.yandex.net/i?id=f90e2c0fc366da38f5a77073e556b3a584d8ee0c-4843900-images-thumbs&n=13">
+                    <h4>Крутая машина, заработок в 1 секунды 1 коин, стоит: 1500</h4>
+                    <button onclick="sell3()" class="button">Купить</button>
+                    <h3>Игрушка</h3>
+                    <img src="https://cdn1.ozone.ru/s3/multimedia-7/6890213743.jpg">
+                    <h4>Просто крутая игрушка, стоит: 500</h4>
+                    <button onclick="sell4()" class="button">Купить</button>
+                    <h3>Ноутбук</h3>
+                    <img src="https://avatars.mds.yandex.net/get-mpic/5254781/2a000001921ee7f2788f68cc1c7e78bf357f/orig">
+                    <h4>Крутой ноутбук, заработок в 1 секунду 1 коин, стоимость: 2000</h4>
+                    <button onclick="sell5()" class="button">Купить</button>
+                    <h3>Книга</h3>
+                    <img src="https://cdn1.ozone.ru/s3/multimedia-s/6329358088.jpg">
+                    <h4>Просто крутая книга, стоит: 300</h4>
+                    <button onclick="sell6()" class="button">Купить</button>
+                </div>
+                
+            </div>
+
+            <div id="myDiv" class="hidden">
+                <h3>Придумайте сначала имя своей капибаре</h3>
+                <input type="text" id="Name" placeholder="Введите имя">
+                <button id="Check" class="button">Пройти дальше</button>
+                <p id="message"></p>
+            </div>
+    </div>
+    <script src="script.js"></script>
+    </body>
+</html>
+
+<!--https://avatars.mds.yandex.net/i?id=df6d7fb3590494b3483897a23d06d055_l-9847927-images-thumbs&n=13-->
